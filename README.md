@@ -19,14 +19,14 @@ Em **Assets**, escolha `L-Gamer-…-Windows-x64.zip` para uma instalação nova.
 
 Passe o mouse sobre os ícones para ver as dicas. Na primeira abertura do painel e após a importação, o app mede o ping dos servidores salvos. A estrela marca a menor mediana de três respostas. **N/D** indica respostas insuficientes. A latência no Discord pode ser diferente.
 
-Na **engrenagem**, você pode ligar a seleção do menor ping no painel, a abertura do Discord após conectar e a minimização automática. Apenas a medição do ping vem ativada em instalações novas.
+Na **engrenagem**, você pode ligar a seleção do menor ping no painel, a abertura do Discord após conectar e a minimização automática. A medição do ping e a exibição da bolinha na barra ao minimizar vêm ativadas.
 
 - **Iniciar com o Windows na bandeja** abre o app minimizado quando você entra no Windows.
 - **Conectar à rota de menor ping ao entrar no Windows** também ativa o início na bandeja. O app mede os perfis salvos e conecta apenas o Discord à rota com a menor mediana válida. Se a rede demorar, ele repete a medição por até 45 segundos. Sem resposta válida, não inicia uma conexão. Use o menu da bandeja para cancelar.
 - Abrir o app manualmente ou atualizar não inicia uma conexão. Desligar o início com o Windows também desliga a conexão automática.
 - **Minimizar para a bandeja ao clicar no X** mantém o aplicativo aberto e a VPN ativa ao fechar a janela. A opção vem desligada. Para encerrar, clique com o botão direito no ícone da bandeja e escolha **Sair**. Se houver uma sessão da VPN, confirme a desconexão.
 
-A **bolinha verde** no ícone da bandeja indica que o WireSock confirmou a conexão da VPN do L Gamer. Ela também aparece no botão da janela na barra de tarefas. Quando o painel está oculto, consulte a bandeja ao lado do relógio. O atalho fixado pode manter o ícone original.
+A **bolinha verde** indica que o WireSock confirmou a conexão da VPN. Mesmo minimizado, o L Gamer mostra o indicador na bandeja e mantém o botão ativo na barra de tarefas. Se você fixou essa mesma cópia, o Windows usa o botão fixado. Para deixar só o ícone da bandeja ao minimizar, desative **Manter a bolinha verde na barra de tarefas ao minimizar** na engrenagem.
 
 Ao minimizar, clique no ícone ao lado do relógio ou no atalho fixado na barra de tarefas para restaurar a janela no tamanho anterior. Para mudar de país, desconecte primeiro. Se for mover ou apagar a pasta do app, desative o início automático antes.
 
