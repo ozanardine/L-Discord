@@ -11,15 +11,17 @@ Em **Assets**, escolha `L-Gamer-…-Windows-x64.zip` para uma instalação nova.
 1. Clique com o botão direito no ZIP, escolha **Extrair tudo** e mantenha os arquivos juntos em uma pasta local com permissão de escrita.
 2. Abra **L Gamer.exe**. O executável não tem certificado Authenticode. Confira a origem do arquivo antes de usá-lo. O app requer .NET Framework 4.8 e o painel integrado usa [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 3. Se você quer apenas o [contador de desempenho](#contador-de-desempenho), já pode usá-lo. Para usar a VPN, instale o Discord para Windows na pasta padrão do seu usuário. Se aparecer **Instalar WireSock**, siga o assistente oficial. A instalação do driver e dos serviços exige permissão de administrador e pode interromper a internet brevemente. Para uso pessoal, há a [edição gratuita](https://wiresock.net/license/wiresock_eula). Deixe o L Gamer controlar a VPN. A janela do WireSock pode ficar fechada.
-4. Clique em **Canadá**, **Estados Unidos** ou **Países Baixos** e entre com sua própria conta [Proton VPN](https://protonvpn.com/free-vpn). Em WireGuard, dê um nome ao perfil, escolha Windows e abra a lista de servidores gratuitos. **Localizar** destaca os servidores disponíveis na página. Escolha um deles e clique em **Criar** e **Baixar**. [Veja o guia da Proton](https://protonvpn.com/support/wireguard-configurations).
-5. Clique em **Concluir** para usar esse perfil ou em **Próximo país** para configurar os demais na mesma janela. Se já tiver os arquivos, use o ícone de importação para selecionar um ou vários `.conf`.
+4. Use **+** em **Rotas** e entre na sua conta [Proton VPN](https://protonvpn.com/free-vpn). Há nove sugestões, incluindo México (#6 e #10), Estados Unidos (#28, #148, #38 e #86), Canadá (#4 e #24) e Países Baixos (#30). Escolha uma delas. Em WireGuard, dê um nome ao perfil, marque Windows e use **Localizar**. Na linha do servidor gratuito, clique em **Criar** e **Baixar**. [Veja o guia da Proton](https://protonvpn.com/support/wireguard-configurations).
+5. O L Gamer importa o perfil e marca as rotas salvas. Um perfil basta. Clique em **Concluir** ou escolha outra sugestão. Se o servidor estiver indisponível, você pode escolher outro na Proton. O ícone de arquivo permite importar um ou vários `.conf` da sua conta.
 6. Escolha um perfil e clique em **Conectar**, ou dê dois cliques no perfil. Aguarde **VPN conectada**. Se o Discord já estava aberto, reiniciá-lo renova as conexões e interrompe chamadas e transmissões.
 
 ## Atalhos e preferências
 
 Passe o mouse sobre os ícones para ver as dicas. Na primeira abertura do painel e após a importação, o app mede o ping dos servidores salvos. A estrela marca a menor mediana de três respostas. **N/D** indica respostas insuficientes. A latência no Discord pode ser diferente.
 
-Na **engrenagem**, você pode ligar a seleção do menor ping no painel, a abertura do Discord após conectar e a minimização automática. A medição do ping e a exibição da bolinha na barra ao minimizar vêm ativadas.
+Na **engrenagem**, você pode ativar a seleção do menor ping, a minimização ao conectar e duas ações independentes para o Discord. Uma abre o Discord se estiver fechado. A outra, **Reiniciar o Discord ao conectar**, renova a rota se ele já estiver aberto. As duas vêm desligadas em instalações novas.
+
+**Atenção** ao usar o botão de reiniciar ou ativar o reinício ao conectar. O Discord fecha e reabre sem confirmação, o que encerra chamadas e transmissões. Se ficar na bandeja por três segundos, o L Gamer força a saída. Salve o trabalho antes.
 
 - **Iniciar com o Windows na bandeja** abre o app minimizado quando você entra no Windows.
 - **Conectar à rota de menor ping ao entrar no Windows** também ativa o início na bandeja. O app mede os perfis salvos e conecta apenas o Discord à rota com a menor mediana válida. Se a rede demorar, ele repete a medição por até 45 segundos. Sem resposta válida, não inicia uma conexão. Use o menu da bandeja para cancelar.
@@ -73,7 +75,9 @@ Confira a quantidade e o tamanho antes de confirmar. A exclusão é permanente. 
 
 ## Atualizações
 
-Ao iniciar, o app consulta o GitHub. Você também pode clicar na seta de atualização no topo. Quando houver uma versão nova, desconecte a VPN e escolha **Baixar e instalar**. O app confere a assinatura do aviso e o SHA-256 do ZIP, guarda uma cópia dos arquivos anteriores e reinicia o L Gamer.
+Na **2.5.1 e nas versões anteriores com atualizador**, desconecte a VPN, clique na seta no topo e confirme **Baixar e instalar** uma última vez.
+
+A partir da **2.6.0**, o L Gamer verifica o GitHub ao abrir e a cada seis horas. A seta também permite verificar na hora. O estado aparece ao lado da versão. Se a VPN, o contador de FPS ou uma operação estiverem em uso, o app aguarda. Quando estiver livre, ele baixa a atualização, confere a assinatura do aviso e o SHA-256 do ZIP, guarda uma cópia da versão anterior e reinicia sozinho, sem pedir confirmação. Se estava na bandeja, volta para lá. A atualização não reinicia o Discord.
 
 Se você usa o **L Discord 2.1 ou 2.3**, atualize pelo próprio aplicativo. Seus perfis, preferências e atalhos continuam válidos na mesma conta do Windows. O nome exibido muda para L Gamer. Para preservar os atalhos, o arquivo antigo pode continuar com o nome `L Discord.exe`. Quem ainda usa o RotaSolo precisa desconectá-lo e fechá-lo antes de extrair o ZIP novo.
 
