@@ -24,8 +24,9 @@ Na **engrenagem**, você pode ligar a seleção do menor ping no painel, a abert
 - **Iniciar com o Windows na bandeja** abre o app minimizado quando você entra no Windows.
 - **Conectar à rota de menor ping ao entrar no Windows** também ativa o início na bandeja. O app mede os perfis salvos e conecta apenas o Discord à rota com a menor mediana válida. Se a rede demorar, ele repete a medição por até 45 segundos. Sem resposta válida, não inicia uma conexão. Use o menu da bandeja para cancelar.
 - Abrir o app manualmente ou atualizar não inicia uma conexão. Desligar o início com o Windows também desliga a conexão automática.
+- **Minimizar para a bandeja ao clicar no X** mantém o aplicativo aberto e a VPN ativa ao fechar a janela. A opção vem desligada. Para encerrar, clique com o botão direito no ícone da bandeja e escolha **Sair**. Se houver uma sessão da VPN, confirme a desconexão.
 
-Ao minimizar, clique no ícone ao lado do relógio ou no atalho fixado na barra de tarefas para restaurar a janela no tamanho anterior. O botão direito permite conectar, desconectar e sair. Para mudar de país, desconecte primeiro. Se for mover ou apagar a pasta do app, desative o início automático antes.
+Ao minimizar, clique no ícone ao lado do relógio ou no atalho fixado na barra de tarefas para restaurar a janela no tamanho anterior. Para mudar de país, desconecte primeiro. Se for mover ou apagar a pasta do app, desative o início automático antes.
 
 ## Ferramentas
 
