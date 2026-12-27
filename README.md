@@ -26,7 +26,7 @@ Na **engrenagem**, você pode ligar a seleção do menor ping no painel, a abert
 - Abrir o app manualmente ou atualizar não inicia uma conexão. Desligar o início com o Windows também desliga a conexão automática.
 - **Minimizar para a bandeja ao clicar no X** mantém o aplicativo aberto e a VPN ativa ao fechar a janela. A opção vem desligada. Para encerrar, clique com o botão direito no ícone da bandeja e escolha **Sair**. Se houver uma sessão da VPN, confirme a desconexão.
 
-A **bolinha verde** indica que o WireSock confirmou a conexão da VPN. Mesmo minimizado, o L Gamer mostra o indicador na bandeja e mantém o botão ativo na barra de tarefas. Se você fixou essa mesma cópia, o Windows usa o botão fixado. Para deixar só o ícone da bandeja ao minimizar, desative **Manter a bolinha verde na barra de tarefas ao minimizar** na engrenagem.
+A bolinha mostra o estado da VPN na **bandeja** e na **barra de tarefas**, mesmo com o painel minimizado. **Vermelho** indica que a VPN está desligada ou sem confirmação, **amarelo** indica uma tentativa de conexão e **verde** indica que o WireSock confirmou a sessão. Passe o mouse sobre o ícone da bandeja para ler o estado. Se você fixou a mesma cópia do L Gamer, o Windows usa o botão fixado. Para usar só a bandeja ao minimizar, desative **Manter o indicador da VPN na barra de tarefas ao minimizar** na engrenagem.
 
 Ao minimizar, clique no ícone ao lado do relógio ou no atalho fixado na barra de tarefas para restaurar a janela no tamanho anterior. Para mudar de país, desconecte primeiro. Se for mover ou apagar a pasta do app, desative o início automático antes.
 
