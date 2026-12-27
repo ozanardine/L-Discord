@@ -45,7 +45,9 @@ Com o L Gamer aberto, deixe o jogo em primeiro plano. Use **janela sem bordas** 
 | **Controles ao lado de FPS** ou botão direito em **FPS** | Personalizar o contador |
 | Botão direito na bandeja | Ligar, desligar, mudar de posição ou personalizar |
 
-Se usar o botão **FPS**, volte ao jogo. O contador pode reconhecer o Tarkov aberto ou selecionar a próxima janela compatível em primeiro plano. Para trocar de jogo, desligue o contador e ligue de novo com o jogo desejado em foco.
+A partir da **2.7.1**, use **Ctrl + Shift + F10** dentro do jogo para escolher a janela em foco. Pelo botão **FPS** ou pelo menu da bandeja, volte ao jogo em até 30 segundos. A primeira janela compatível que ficar em foco por meio segundo será selecionada. O botão mostra **…** durante a espera. Clique de novo para cancelar.
+
+Ao minimizar o jogo ou usar **Alt + Tab**, o painel desaparece e a coleta pausa. Ao voltar à mesma janela, as métricas recomeçam com um novo histórico. Fechar a janela encerra o contador. Para trocar de jogo, desligue o contador e ligue de novo no outro jogo.
 
 ### Escolha quanto espaço usar
 
@@ -63,7 +65,11 @@ Clique nas métricas para mostrar ou ocultar cada uma. A prévia usa dados de ex
 - **Hz** mostra a taxa configurada no Windows para a tela do jogo. Uso de CPU, GPU e RAM são do PC inteiro. Os MHz da CPU são uma estimativa. Os sensores da GPU dependem do driver AMD ou NVIDIA e podem corresponder a outra placa em PCs com várias GPUs.
 - **CPU °C** consulta somente o Windows. Quando o firmware identifica uma única [zona térmica](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/global-thermal-mgmt) da CPU e fornece uma leitura válida, o contador mostra a temperatura dessa zona. Ela pode diferir da temperatura interna do processador. Um traço indica leitura indisponível. Essa métrica vem oculta nos modelos menores. A versão 2.5.1 deixou de consultar arquivos da AMD e sensores compartilhados do HWiNFO. Se você iniciou um registro na AMD, interrompa-o no próprio AMD Software.
 
-O contador usa uma janela externa. Ative uma métrica de quadros para usar o [PresentMon 2.6.1 da Intel](https://github.com/GameTechDev/PresentMon/releases/tag/v2.6.1) incluído no aplicativo. Exibir só FPS e ms mantém o coletor de hardware desligado. As medições ficam no PC. O contador não injeta código no jogo nem instala drivers. O suporte depende do jogo e das permissões da conta. Se aparecer um aviso de permissão, consulte um administrador sobre o grupo **Performance Log Users**. O app não altera essas permissões. Se você forçar o encerramento do L Gamer, o PresentMon pode continuar até o fim do ciclo de 10 minutos.
+O contador mantém uma janela externa, sem injetar código no jogo nem instalar drivers. As medições ficam no PC. O [PresentMon 2.6.1 da Intel](https://github.com/GameTechDev/PresentMon/blob/v2.6.1/README-ConsoleApplication.md) usa os eventos de desempenho do Windows com filtro pelo processo do jogo e rastreamento de teclado e mouse desativado. O L Gamer chama esse coletor somente para FPS, ms ou 1% low. Selecione apenas essas métricas para manter o auxiliar de sensores desligado. O auxiliar consulta os sensores escolhidos no modelo.
+
+Se o Windows não permitir identificar o processo ao usar o atalho, as métricas de quadros ficam indisponíveis. Os sensores selecionados continuam funcionando quando disponíveis. O contador não altera permissões. Se o L Gamer for encerrado à força ou o Windows não confirmar a parada, o PresentMon pode continuar até o fim do ciclo de 10 minutos.
+
+Confira as regras do jogo. O [BattlEye](https://www.battleye.com/support/faq/) informa que o desenvolvedor pode restringir sobreposições. O L Gamer não tem homologação do BattlEye. Se o jogo bloquear a sobreposição ou exibir um aviso de incompatibilidade, desligue o contador.
 
 ## Ferramentas
 
