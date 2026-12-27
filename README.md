@@ -4,7 +4,7 @@ Aplicativo independente para Windows 10 e 11 x64. Usa o WireSock para direcionar
 
 **[Baixar a versão mais recente para Windows x64](https://github.com/ozanardine/L-Discord/releases/latest)**
 
-Em **Assets**, escolha `L-Gamer-2.4.0-Windows-x64.zip` para uma instalação nova. O ZIP com o nome `L-Discord` e o arquivo `latest.txt` atendem ao atualizador. Os pacotes que o GitHub chama de *Source code* contêm a documentação deste repositório.
+Em **Assets**, escolha `L-Gamer-…-Windows-x64.zip` para uma instalação nova. O ZIP com o nome `L-Discord` e o arquivo `latest.txt` atendem ao atualizador. Os pacotes que o GitHub chama de *Source code* contêm a documentação deste repositório.
 
 ## Primeira instalação
 
@@ -25,7 +25,7 @@ Na **engrenagem**, você pode ligar a seleção do menor ping no painel, a abert
 - **Conectar à rota de menor ping ao entrar no Windows** também ativa o início na bandeja. O app mede os perfis salvos e conecta apenas o Discord à rota com a menor mediana válida. Se a rede demorar, ele repete a medição por até 45 segundos. Sem resposta válida, não inicia uma conexão. Use o menu da bandeja para cancelar.
 - Abrir o app manualmente ou atualizar não inicia uma conexão. Desligar o início com o Windows também desliga a conexão automática.
 
-Ao minimizar, clique no ícone ao lado do relógio para voltar. O botão direito permite conectar, desconectar e sair. Para mudar de país, desconecte primeiro. Se for mover ou apagar a pasta do app, desative o início automático antes.
+Ao minimizar, clique no ícone ao lado do relógio ou no atalho fixado na barra de tarefas para restaurar a janela no tamanho anterior. O botão direito permite conectar, desconectar e sair. Para mudar de país, desconecte primeiro. Se for mover ou apagar a pasta do app, desative o início automático antes.
 
 ## Ferramentas
 
