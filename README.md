@@ -1,16 +1,16 @@
-# L Discord
+# L Gamer
 
-Aplicativo independente para Windows 10 e 11 x64. Usa o WireSock para direcionar o Discord pela VPN, com os demais aplicativos na conexão normal. Você pode comparar os servidores salvos e reiniciar o Discord pelo próprio painel.
+Aplicativo independente para Windows 10 e 11 x64. Usa o WireSock para direcionar o Discord pela VPN, com os demais aplicativos na conexão normal. O painel também permite ajustar o plano de energia, limpar temporários e localizar caches do Escape from Tarkov. As ferramentas funcionam sem VPN.
 
 **[Baixar a versão mais recente para Windows x64](https://github.com/ozanardine/L-Discord/releases/latest)**
 
-Em **Assets**, escolha o arquivo `L-Discord-…-Windows-x64.zip`. O arquivo `latest.txt` serve para a verificação automática. Os pacotes que o GitHub chama de *Source code* contêm a documentação deste repositório.
+Em **Assets**, escolha `L-Gamer-2.4.0-Windows-x64.zip` para uma instalação nova. O ZIP com o nome `L-Discord` e o arquivo `latest.txt` atendem ao atualizador. Os pacotes que o GitHub chama de *Source code* contêm a documentação deste repositório.
 
 ## Primeira instalação
 
-1. Instale o Discord para Windows na pasta padrão do seu usuário. Clique com o botão direito no ZIP, escolha **Extrair tudo** e mantenha os arquivos juntos em uma pasta local com permissão de escrita.
-2. Abra **L Discord.exe**. O executável não tem certificado Authenticode. Confira a origem do arquivo antes de usá-lo. O app requer .NET Framework 4.8 e o painel integrado usa [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
-3. Se aparecer **Instalar WireSock**, siga o assistente oficial. A instalação do driver e dos serviços exige permissão de administrador e pode interromper a internet brevemente. Para uso pessoal, há a [edição gratuita](https://wiresock.net/license/wiresock_eula). Deixe o L Discord controlar a VPN. A janela do WireSock pode ficar fechada.
+1. Clique com o botão direito no ZIP, escolha **Extrair tudo** e mantenha os arquivos juntos em uma pasta local com permissão de escrita.
+2. Abra **L Gamer.exe**. O executável não tem certificado Authenticode. Confira a origem do arquivo antes de usá-lo. O app requer .NET Framework 4.8 e o painel integrado usa [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+3. Para usar a VPN, instale o Discord para Windows na pasta padrão do seu usuário. Se aparecer **Instalar WireSock**, siga o assistente oficial. A instalação do driver e dos serviços exige permissão de administrador e pode interromper a internet brevemente. Para uso pessoal, há a [edição gratuita](https://wiresock.net/license/wiresock_eula). Deixe o L Gamer controlar a VPN. A janela do WireSock pode ficar fechada.
 4. Clique em **Canadá**, **Estados Unidos** ou **Países Baixos** e entre com sua própria conta [Proton VPN](https://protonvpn.com/free-vpn). Em WireGuard, dê um nome ao perfil, escolha Windows e abra a lista de servidores gratuitos. **Localizar** destaca os servidores disponíveis na página. Escolha um deles e clique em **Criar** e **Baixar**. [Veja o guia da Proton](https://protonvpn.com/support/wireguard-configurations).
 5. Clique em **Concluir** para usar esse perfil ou em **Próximo país** para configurar os demais na mesma janela. Se já tiver os arquivos, use o ícone de importação para selecionar um ou vários `.conf`.
 6. Escolha um perfil e clique em **Conectar**, ou dê dois cliques no perfil. Aguarde **VPN conectada**. Se o Discord já estava aberto, reiniciá-lo renova as conexões e interrompe chamadas e transmissões.
@@ -19,20 +19,34 @@ Em **Assets**, escolha o arquivo `L-Discord-…-Windows-x64.zip`. O arquivo `lat
 
 Passe o mouse sobre os ícones para ver as dicas. Na primeira abertura do painel e após a importação, o app mede o ping dos servidores salvos. A estrela marca a menor mediana de três respostas. **N/D** indica respostas insuficientes. A latência no Discord pode ser diferente.
 
-A **engrenagem** abre as preferências. Apenas a medição automática de ping vem ligada. Você pode ativar a seleção do servidor com menor ping, a abertura do Discord após conectar e a minimização automática. Ativar **Iniciar com o Windows** cria um atalho na pasta Inicializar do seu usuário. Ao fazer login no Windows, o L Discord fica na bandeja sem ligar a VPN.
+Na **engrenagem**, você pode ligar a seleção do menor ping no painel, a abertura do Discord após conectar e a minimização automática. Apenas a medição do ping vem ativada em instalações novas.
+
+- **Iniciar com o Windows na bandeja** abre o app minimizado quando você entra no Windows.
+- **Conectar à rota de menor ping ao entrar no Windows** também ativa o início na bandeja. O app mede os perfis salvos e conecta apenas o Discord à rota com a menor mediana válida. Se a rede demorar, ele repete a medição por até 45 segundos. Sem resposta válida, não inicia uma conexão. Use o menu da bandeja para cancelar.
+- Abrir o app manualmente ou atualizar não inicia uma conexão. Desligar o início com o Windows também desliga a conexão automática.
 
 Ao minimizar, clique no ícone ao lado do relógio para voltar. O botão direito permite conectar, desconectar e sair. Para mudar de país, desconecte primeiro. Se for mover ou apagar a pasta do app, desative o início automático antes.
 
+## Ferramentas
+
+Clique na **chave inglesa** para analisar o PC. A seta circular repete a análise. Cada alteração pede confirmação.
+
+- **Plano de energia** oferece Desempenho Máximo em desktops compatíveis ou Alto desempenho quando disponível. O programa pode adicionar o plano se necessário. A troca vale para o PC inteiro e pode aumentar o consumo e a temperatura. Não há garantia de ganho de FPS. **Restaurar** reativa o plano anterior e deixa o plano adicionado disponível. Em computadores com [Modern Standby](https://learn.microsoft.com/en-us/windows/win32/power/power-policy-settings), use os controles de energia do Windows.
+- **Temporários do Windows** considera arquivos `.tmp` e `.temp` criados e modificados há pelo menos sete dias nas pastas Temp do usuário e do Windows.
+- **Cache do Tarkov** localiza caches conhecidos do Escape from Tarkov e do BSG Launcher, inclusive na edição Steam. Feche o jogo, o Arena e o launcher antes de atualizar a análise e clicar em **Limpar**. Pastas do Arena, configurações, credenciais e capturas ficam de fora. O jogo pode recriar o cache na próxima abertura.
+
+Confira a quantidade e o tamanho antes de confirmar. A exclusão é permanente. A limpeza ignora arquivos alterados ou em uso e não solicita elevação de permissões.
+
 ## Atualizações
 
-Ao iniciar, o app consulta o GitHub. Você também pode clicar na seta de atualização no topo. Quando houver uma versão nova, desconecte a VPN e escolha **Baixar e instalar**. O app confere a assinatura do aviso e o SHA-256 do ZIP, guarda uma cópia dos arquivos anteriores e reinicia o L Discord.
+Ao iniciar, o app consulta o GitHub. Você também pode clicar na seta de atualização no topo. Quando houver uma versão nova, desconecte a VPN e escolha **Baixar e instalar**. O app confere a assinatura do aviso e o SHA-256 do ZIP, guarda uma cópia dos arquivos anteriores e reinicia o L Gamer.
 
-Quem usa o antigo RotaSolo precisa desconectá-lo e fechar a janela antes de abrir o primeiro ZIP do L Discord. Os perfis já salvos na mesma conta do Windows são mantidos.
+Se você usa o **L Discord 2.1 ou 2.3**, atualize pelo próprio aplicativo. Seus perfis, preferências e atalhos continuam válidos na mesma conta do Windows. O nome exibido muda para L Gamer. Para preservar os atalhos, o arquivo antigo pode continuar com o nome `L Discord.exe`. Quem ainda usa o RotaSolo precisa desconectá-lo e fechá-lo antes de extrair o ZIP novo.
 
 ## Privacidade e limites
 
 - Nunca envie sua senha, arquivos `.conf` ou a pasta de dados. Cada pessoa deve gerar seus próprios perfis. O cofre usa a proteção da conta do Windows. O WireSock Free mantém uma cópia temporária sem criptografia durante a sessão.
-- O app compara o IPv4 externo do próprio L Discord pelo [ipify](https://www.ipify.org/). O DNS continua no Windows. O IPv6 pode ficar fora de perfis que só cobrem IPv4. Se a VPN cair, o Discord pode voltar à conexão normal.
-- Alterar o IP não muda a região de voz nem garante acesso ao Go Live. O projeto é independente e não tem vínculo oficial com o Discord, a Proton ou o WireSock.
+- O app compara o IPv4 externo do próprio L Gamer pelo [ipify](https://www.ipify.org/). O DNS continua no Windows. O IPv6 pode ficar fora de perfis que só cobrem IPv4. Se a VPN cair, o Discord pode voltar à conexão normal.
+- Alterar o IP não muda a região de voz nem garante acesso ao Go Live. O projeto é independente e não tem vínculo oficial com o Discord, a Proton, o WireSock ou a Battlestate Games.
 
 O arquivo **COMECAR-AQUI.txt** incluído no ZIP traz as instruções para consulta offline.
