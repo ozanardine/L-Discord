@@ -32,23 +32,34 @@ Ao minimizar, clique no ícone ao lado do relógio ou no atalho fixado na barra 
 
 ## Contador de desempenho
 
-Com o L Gamer aberto, deixe o jogo em primeiro plano. Use o modo **janela sem bordas** ou **janela**. Em tela cheia exclusiva, a sobreposição pode ficar oculta. O contador funciona sem VPN, MSI Afterburner ou RTSS.
+Com o L Gamer aberto, deixe o jogo em primeiro plano. Use **janela sem bordas** ou **janela**. Em tela cheia exclusiva, a sobreposição pode ficar oculta. O contador funciona sem VPN, MSI Afterburner ou RTSS.
 
 | Controle | Ação |
 | --- | --- |
-| **Ctrl + Shift + F10** | Mostrar o contador ou ocultá-lo e parar a coleta |
-| **Ctrl + Shift + F11** | Mudar para o próximo canto da tela |
-| **FPS** no topo do painel | Ligar ou desligar o contador |
-| Botão direito na bandeja | Ligar, desligar ou mudar de canto se algum atalho estiver ocupado |
+| **Ctrl + Shift + F10** ou botão **FPS** | Mostrar o contador ou ocultá-lo e parar a coleta |
+| **Ctrl + Shift + F11** | Percorrer as nove posições da tela e salvar a posição |
+| **Controles ao lado de FPS** ou botão direito em **FPS** | Personalizar o contador |
+| Botão direito na bandeja | Ligar, desligar, mudar de posição ou personalizar |
 
-Se usar o botão **FPS**, volte ao jogo. O contador pode reconhecer o Tarkov já aberto ou selecionar a próxima janela compatível em primeiro plano. Confira o nome no topo. Para trocar de jogo, desligue o contador e ligue de novo com o jogo desejado em foco.
+Se usar o botão **FPS**, volte ao jogo. O contador pode reconhecer o Tarkov aberto ou selecionar a próxima janela compatível em primeiro plano. Para trocar de jogo, desligue o contador e ligue de novo com o jogo desejado em foco.
 
-- **FPS** e **ms** mostram a taxa de apresentação e o tempo médio por quadro no último segundo. O gráfico mostra os últimos 90 intervalos. Picos indicam quadros mais demorados. O ping da VPN é medido separadamente.
+### Escolha quanto espaço usar
+
+- **Mínimo** é o novo padrão. Mostra FPS e ms numa linha discreta. Para ver só FPS, desmarque **ms**.
+- **Faixa** combina os indicadores do jogo, da CPU e da GPU em uma linha horizontal.
+- **Compacto** organiza os indicadores por linha e inclui o 1% low e o uso de RAM.
+- **Clássico** preserva o painel original completo com o gráfico e as métricas fixas.
+
+Clique nas métricas para mostrar ou ocultar cada uma. A prévia usa dados de exemplo. Cada um dos três modelos menores lembra sua seleção. **Restaurar** recupera as métricas originais daquele modelo. Escolha uma das nove regiões, ajuste tamanho (75% a 150%), opacidade do fundo e margem da borda. No centro, a margem não se aplica. **Salvar** aplica os ajustes inclusive durante uma partida. **Cancelar** ou **Esc** descarta a edição.
+
+### Como ler as métricas
+
+- **FPS** e **ms** mostram a taxa de apresentação e o tempo médio por quadro no último segundo. O gráfico do modelo clássico mostra os últimos 90 intervalos. O ping da VPN é medido separadamente.
 - **1% low** converte em FPS a média dos tempos do 1% de quadros mais lentos dos últimos 10 segundos. Aparece a partir de 100 amostras.
-- **Hz** mostra a taxa configurada no Windows para a tela do jogo. Uso de CPU, GPU e RAM são do PC inteiro. Os MHz da CPU são uma estimativa. Temperatura, uso e frequência da GPU dependem dos drivers AMD ou NVIDIA e podem corresponder a outra placa em PCs com várias GPUs.
-- **—** indica dado indisponível. Para a temperatura do processador, o L Gamer pode ler sensores compartilhados pelo HWiNFO ou um CSV recente e compatível do [AMD Software](https://www.amd.com/en/resources/support-articles/faqs/DH3-038.html). Na AMD, em **Desempenho → Métricas**, habilite o registro de temperatura da CPU, mantenha a pasta padrão `%LOCALAPPDATA%\AMD\CN` e inicie o registro com intervalo de 1 segundo. Pare o registro na AMD ao terminar para evitar que o arquivo continue crescendo.
+- **Hz** mostra a taxa configurada no Windows para a tela do jogo. Uso de CPU, GPU e RAM são do PC inteiro. Os MHz da CPU são uma estimativa. Os sensores da GPU dependem do driver AMD ou NVIDIA e podem corresponder a outra placa em PCs com várias GPUs.
+- **CPU °C** consulta somente o Windows. Quando o firmware identifica uma única [zona térmica](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/global-thermal-mgmt) da CPU e fornece uma leitura válida, o contador mostra a temperatura dessa zona. Ela pode diferir da temperatura interna do processador. Um traço indica leitura indisponível. Essa métrica vem oculta nos modelos menores. A versão 2.5.1 deixou de consultar arquivos da AMD e sensores compartilhados do HWiNFO. Se você iniciou um registro na AMD, interrompa-o no próprio AMD Software.
 
-O L Gamer usa uma janela externa e o [PresentMon 2.6.1 da Intel](https://github.com/GameTechDev/PresentMon/releases/tag/v2.6.1) incluído no aplicativo. As medições ficam no PC. O contador não injeta código no jogo, não altera o anticheat e não instala drivers. O suporte depende do jogo e das permissões da conta para ler eventos de desempenho do Windows. Se aparecer um aviso de permissão, consulte um administrador sobre o grupo **Performance Log Users**. O L Gamer não altera essas permissões. Se você forçar o encerramento do L Gamer, o PresentMon pode continuar até o fim do ciclo de 10 minutos.
+O contador usa uma janela externa. Ative uma métrica de quadros para usar o [PresentMon 2.6.1 da Intel](https://github.com/GameTechDev/PresentMon/releases/tag/v2.6.1) incluído no aplicativo. Exibir só FPS e ms mantém o coletor de hardware desligado. As medições ficam no PC. O contador não injeta código no jogo nem instala drivers. O suporte depende do jogo e das permissões da conta. Se aparecer um aviso de permissão, consulte um administrador sobre o grupo **Performance Log Users**. O app não altera essas permissões. Se você forçar o encerramento do L Gamer, o PresentMon pode continuar até o fim do ciclo de 10 minutos.
 
 ## Ferramentas
 
