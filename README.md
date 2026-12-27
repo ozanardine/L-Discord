@@ -1,6 +1,6 @@
 # L Gamer
 
-Aplicativo independente para Windows 10 e 11 x64. Usa o WireSock para direcionar o Discord pela VPN, com os demais aplicativos na conexão normal. O painel também permite ajustar o plano de energia, limpar temporários e localizar caches do Escape from Tarkov. As ferramentas funcionam sem VPN.
+Aplicativo independente para Windows 10 e 11 x64. Usa o WireSock para direcionar o Discord pela VPN, com os demais aplicativos na conexão normal. O painel também permite acompanhar o desempenho dos jogos, ajustar o plano de energia, limpar temporários e localizar caches do Escape from Tarkov. As ferramentas funcionam sem VPN.
 
 **[Baixar a versão mais recente para Windows x64](https://github.com/ozanardine/L-Discord/releases/latest)**
 
@@ -10,7 +10,7 @@ Em **Assets**, escolha `L-Gamer-…-Windows-x64.zip` para uma instalação nova.
 
 1. Clique com o botão direito no ZIP, escolha **Extrair tudo** e mantenha os arquivos juntos em uma pasta local com permissão de escrita.
 2. Abra **L Gamer.exe**. O executável não tem certificado Authenticode. Confira a origem do arquivo antes de usá-lo. O app requer .NET Framework 4.8 e o painel integrado usa [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
-3. Para usar a VPN, instale o Discord para Windows na pasta padrão do seu usuário. Se aparecer **Instalar WireSock**, siga o assistente oficial. A instalação do driver e dos serviços exige permissão de administrador e pode interromper a internet brevemente. Para uso pessoal, há a [edição gratuita](https://wiresock.net/license/wiresock_eula). Deixe o L Gamer controlar a VPN. A janela do WireSock pode ficar fechada.
+3. Se você quer apenas o [contador de desempenho](#contador-de-desempenho), já pode usá-lo. Para usar a VPN, instale o Discord para Windows na pasta padrão do seu usuário. Se aparecer **Instalar WireSock**, siga o assistente oficial. A instalação do driver e dos serviços exige permissão de administrador e pode interromper a internet brevemente. Para uso pessoal, há a [edição gratuita](https://wiresock.net/license/wiresock_eula). Deixe o L Gamer controlar a VPN. A janela do WireSock pode ficar fechada.
 4. Clique em **Canadá**, **Estados Unidos** ou **Países Baixos** e entre com sua própria conta [Proton VPN](https://protonvpn.com/free-vpn). Em WireGuard, dê um nome ao perfil, escolha Windows e abra a lista de servidores gratuitos. **Localizar** destaca os servidores disponíveis na página. Escolha um deles e clique em **Criar** e **Baixar**. [Veja o guia da Proton](https://protonvpn.com/support/wireguard-configurations).
 5. Clique em **Concluir** para usar esse perfil ou em **Próximo país** para configurar os demais na mesma janela. Se já tiver os arquivos, use o ícone de importação para selecionar um ou vários `.conf`.
 6. Escolha um perfil e clique em **Conectar**, ou dê dois cliques no perfil. Aguarde **VPN conectada**. Se o Discord já estava aberto, reiniciá-lo renova as conexões e interrompe chamadas e transmissões.
@@ -29,6 +29,26 @@ Na **engrenagem**, você pode ligar a seleção do menor ping no painel, a abert
 A bolinha mostra o estado da VPN na **bandeja** e na **barra de tarefas**, mesmo com o painel minimizado. **Vermelho** indica que a VPN está desligada ou sem confirmação, **amarelo** indica uma tentativa de conexão e **verde** indica que o WireSock confirmou a sessão. Passe o mouse sobre o ícone da bandeja para ler o estado. Se você fixou a mesma cópia do L Gamer, o Windows usa o botão fixado. Para usar só a bandeja ao minimizar, desative **Manter o indicador da VPN na barra de tarefas ao minimizar** na engrenagem.
 
 Ao minimizar, clique no ícone ao lado do relógio ou no atalho fixado na barra de tarefas para restaurar a janela no tamanho anterior. Para mudar de país, desconecte primeiro. Se for mover ou apagar a pasta do app, desative o início automático antes.
+
+## Contador de desempenho
+
+Com o L Gamer aberto, deixe o jogo em primeiro plano. Use o modo **janela sem bordas** ou **janela**. Em tela cheia exclusiva, a sobreposição pode ficar oculta. O contador funciona sem VPN, MSI Afterburner ou RTSS.
+
+| Controle | Ação |
+| --- | --- |
+| **Ctrl + Shift + F10** | Mostrar o contador ou ocultá-lo e parar a coleta |
+| **Ctrl + Shift + F11** | Mudar para o próximo canto da tela |
+| **FPS** no topo do painel | Ligar ou desligar o contador |
+| Botão direito na bandeja | Ligar, desligar ou mudar de canto se algum atalho estiver ocupado |
+
+Se usar o botão **FPS**, volte ao jogo. O contador pode reconhecer o Tarkov já aberto ou selecionar a próxima janela compatível em primeiro plano. Confira o nome no topo. Para trocar de jogo, desligue o contador e ligue de novo com o jogo desejado em foco.
+
+- **FPS** e **ms** mostram a taxa de apresentação e o tempo médio por quadro no último segundo. O gráfico mostra os últimos 90 intervalos. Picos indicam quadros mais demorados. O ping da VPN é medido separadamente.
+- **1% low** converte em FPS a média dos tempos do 1% de quadros mais lentos dos últimos 10 segundos. Aparece a partir de 100 amostras.
+- **Hz** mostra a taxa configurada no Windows para a tela do jogo. Uso de CPU, GPU e RAM são do PC inteiro. Os MHz da CPU são uma estimativa. Temperatura, uso e frequência da GPU dependem dos drivers AMD ou NVIDIA e podem corresponder a outra placa em PCs com várias GPUs.
+- **—** indica dado indisponível. Para a temperatura do processador, o L Gamer pode ler sensores compartilhados pelo HWiNFO ou um CSV recente e compatível do [AMD Software](https://www.amd.com/en/resources/support-articles/faqs/DH3-038.html). Na AMD, em **Desempenho → Métricas**, habilite o registro de temperatura da CPU, mantenha a pasta padrão `%LOCALAPPDATA%\AMD\CN` e inicie o registro com intervalo de 1 segundo. Pare o registro na AMD ao terminar para evitar que o arquivo continue crescendo.
+
+O L Gamer usa uma janela externa e o [PresentMon 2.6.1 da Intel](https://github.com/GameTechDev/PresentMon/releases/tag/v2.6.1) incluído no aplicativo. As medições ficam no PC. O contador não injeta código no jogo, não altera o anticheat e não instala drivers. O suporte depende do jogo e das permissões da conta para ler eventos de desempenho do Windows. Se aparecer um aviso de permissão, consulte um administrador sobre o grupo **Performance Log Users**. O L Gamer não altera essas permissões. Se você forçar o encerramento do L Gamer, o PresentMon pode continuar até o fim do ciclo de 10 minutos.
 
 ## Ferramentas
 
