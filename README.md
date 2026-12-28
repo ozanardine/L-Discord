@@ -11,22 +11,42 @@ Em **Assets**, escolha `L-Gamer-…-Windows-x64.zip` para uma instalação nova.
 1. Clique com o botão direito no ZIP, escolha **Extrair tudo** e mantenha os arquivos juntos em uma pasta local com permissão de escrita.
 2. Abra **L Gamer.exe**. O executável não tem certificado Authenticode. Confira a origem do arquivo antes de usá-lo. O app requer .NET Framework 4.8 e o painel integrado usa [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 3. Para usar a VPN, instale o Discord para Windows na pasta padrão do seu usuário. Se aparecer **Instalar WireSock**, siga o assistente oficial. A instalação do driver e dos serviços exige permissão de administrador e pode interromper a internet brevemente. Para uso pessoal, há a [edição gratuita](https://wiresock.net/license/wiresock_eula). Deixe o L Gamer controlar a VPN. A janela do WireSock pode ficar fechada.
-4. Com a VPN desligada, clique em **+** em **Rotas** ou em **Configurar rotas**. Entre na sua conta [Proton VPN](https://protonvpn.com/free-vpn) na janela integrada e faça a verificação que a Proton solicitar. A partir da **2.7.0**, esse fluxo solicita até nove perfis WireGuard gratuitos e os salva no cofre desta conta do Windows. O L Gamer usa a página oficial de [configuração do WireGuard](https://protonvpn.com/support/wireguard-configurations).
-5. Acompanhe o progresso e mantenha a janela aberta. O L Gamer pula os servidores já salvos e fecha a janela ao completar as nove rotas. Se alguma estiver indisponível ou a Proton solicitar outra verificação, os perfis salvos continuam disponíveis. Um perfil basta para conectar. Use **Modo manual** antes de entrar para escolher uma rota por vez.
-6. Escolha um perfil e clique em **Conectar**, ou dê dois cliques no perfil. Aguarde **VPN conectada**. Se o Discord já estava aberto, reiniciá-lo renova as conexões e interrompe chamadas e transmissões.
+4. Com a VPN desligada, adicione pelo menos uma rota em **Rotas**. É possível usar os dois provedores no mesmo PC.
+5. Escolha o perfil e clique em **Conectar** ou dê dois cliques sobre ele. Aguarde **VPN conectada**. Se o Discord já estava aberto, reiniciá-lo renova as conexões e interrompe chamadas e transmissões.
+
+### Buenos Aires 1 pela Jantit
+
+A partir da versão **2.9.0**, clique em **Jantit** para abrir o [cadastro oficial WireGuard de Buenos Aires 1](https://www.vpnjantit.com/create-free-account?server=ar1&type=WireGuard) na janela integrada. Preencha o formulário, faça a verificação do site e baixe o perfil individual `.conf` nessa janela. Se o site ou o download falhar, use **Abrir no navegador** e depois **Jantit → Importar .conf**.
+
+Confira o prazo informado pela Jantit. Em **Válido até**, informe a data e a hora de vencimento no horário local do PC. Os atalhos de dias contam a partir de agora. Confira o valor antes de clicar em **Salvar rota**. O botão Jantit verifica o servidor `ar1.vpnjantit.com:1024` ou um IP confirmado pelo DNS desse servidor na mesma porta.
+
+A rota gratuita é temporária. Para renovar, repita o processo no botão **Jantit**. O novo perfil substitui o anterior de Buenos Aires 1, preservando os da Proton. O L Gamer considera o prazo informado por você. A disponibilidade e o vencimento efetivo dependem da [Jantit](https://www.vpnjantit.com/free-wireguard-argentina).
+
+### Rotas alternativas pela Proton
+
+Clique em **+** em **Rotas** ou em **Configurar rotas**. Entre na sua conta [Proton VPN](https://protonvpn.com/free-vpn) na janela integrada e faça a verificação que a Proton solicitar. Esse fluxo solicita até nove perfis gratuitos e os salva no cofre desta conta do Windows. O L Gamer usa a página oficial de [configuração do WireGuard](https://protonvpn.com/support/wireguard-configurations).
+
+Mantenha a janela aberta. O L Gamer pula os servidores já salvos e fecha a janela ao completar as nove rotas. Se alguma estiver indisponível ou a Proton solicitar outra verificação, os perfis salvos continuam disponíveis. Use **Modo manual** antes de entrar para escolher uma rota por vez.
 
 O conjunto inclui México (#6 e #10), Estados Unidos (#28, #148, #38 e #86), Canadá (#4 e #24) e Países Baixos (#30). A disponibilidade depende da conta e da Proton. O L Gamer não revoga certificados. Se você tiver um certificado do L Gamer na Proton sem uma cópia local, importe seu arquivo `.conf` ou gere outra configuração manualmente com nome diferente. A criação automática depende da estrutura da página e pode ser interrompida por alterações no site ou pelos [limites de uso da Proton](https://proton.me/legal/terms).
 
+## Como escolher a rota
+
+Por padrão, o painel mede a estabilidade ao abrir e após a importação. Passe o mouse sobre a rota para ver ping mediano, oscilação e quantidade de respostas. O L Gamer testa o caminho até o servidor VPN. A latência e a qualidade da transmissão dentro do Discord também dependem do restante do trajeto.
+
+- A estrela indica a menor pontuação entre as rotas elegíveis. Em oito tentativas, o app soma o ping mediano, o dobro da oscilação média entre respostas, metade do pico acima da mediana e cinco pontos por ponto percentual sem resposta. Buenos Aires 1 tem uma preferência de cinco pontos se receber as oito respostas e a oscilação for de até 10 ms.
+- O app exige pelo menos seis respostas para selecionar uma rota automaticamente. **Instável** indica uma a cinco respostas e **N/D** indica nenhuma. Alguns servidores bloqueiam esses testes. Você ainda pode tentar a conexão manual. Perfis marcados como **Vencida** precisam de renovação.
+- Na engrenagem, **Selecionar a rota mais estável no painel** seleciona o melhor resultado sem conectar. O L Gamer mantém a sua escolha se você selecionar outra rota durante o teste. As preferências das versões anteriores continuam valendo.
+
 ## Atalhos e preferências
 
-Passe o mouse sobre os ícones para ver as dicas. Na primeira abertura do painel e após a importação, o app mede o ping dos servidores salvos. A estrela marca a menor mediana de três respostas. **N/D** indica respostas insuficientes. A latência no Discord pode ser diferente.
-
-Na **engrenagem**, você pode ativar a seleção do menor ping, a minimização ao conectar e duas ações independentes para o Discord. Uma abre o Discord se estiver fechado. A outra, **Reiniciar o Discord ao conectar**, renova a rota se ele já estiver aberto. As duas vêm desligadas em instalações novas.
+Na **engrenagem**, você pode ativar a minimização ao conectar e duas ações independentes para o Discord. Uma abre o Discord se estiver fechado. A outra, **Reiniciar o Discord ao conectar**, renova a rota se ele já estiver aberto. As duas vêm desligadas em instalações novas.
 
 **Atenção** ao usar o botão de reiniciar ou ativar o reinício ao conectar. O Discord fecha e reabre sem confirmação, o que encerra chamadas e transmissões. Se ficar na bandeja por três segundos, o L Gamer força a saída. Salve o trabalho antes.
 
 - **Iniciar com o Windows na bandeja** abre o app minimizado quando você entra no Windows.
-- **Conectar à rota de menor ping ao entrar no Windows** também ativa o início na bandeja. O app mede os perfis salvos e conecta apenas o Discord à rota com a menor mediana válida. Se a rede demorar, ele repete a medição por até 45 segundos. Sem resposta válida, não inicia uma conexão. Use o menu da bandeja para cancelar.
+- **Conectar à rota mais estável ao entrar no Windows** também ativa o início na bandeja. O app mede os perfis salvos e conecta apenas o Discord à melhor rota elegível. Se a rede demorar, ele repete a medição por até 45 segundos. Sem resposta válida, não inicia uma conexão. Use o menu da bandeja para cancelar.
+- Só na conexão automática ao entrar no Windows, se o WireSock recusar a conexão da Jantit e a sessão for limpa, o app pode tentar uma única rota padrão da Proton aprovada no mesmo teste. Falhas de proteção ou cancelamento impedem a nova tentativa. O app não troca uma VPN ativa nem detecta chamadas em andamento.
 - Abrir o app manualmente ou atualizar não inicia uma conexão. Desligar o início com o Windows também desliga a conexão automática.
 - **Minimizar para a bandeja ao clicar no X** mantém o aplicativo aberto e a VPN ativa ao fechar a janela. A opção vem desligada. Para encerrar, clique com o botão direito no ícone da bandeja e escolha **Sair**. Se houver uma sessão da VPN, confirme a desconexão.
 
@@ -56,6 +76,6 @@ Se você usa o **L Discord 2.1 ou 2.3**, atualize pelo próprio aplicativo. Seus
 
 - Nunca envie sua senha, arquivos `.conf` ou a pasta de dados. Cada pessoa deve gerar seus próprios perfis. O cofre usa a proteção da conta do Windows. O WireSock Free mantém uma cópia temporária sem criptografia durante a sessão.
 - O app compara o IPv4 externo do próprio L Gamer pelo [ipify](https://www.ipify.org/). O DNS continua no Windows. O IPv6 pode ficar fora de perfis que só cobrem IPv4. Se a VPN cair, o Discord pode voltar à conexão normal.
-- Alterar o IP não muda a região de voz nem garante acesso ao Go Live. O projeto é independente e não tem vínculo oficial com o Discord, a Proton, o WireSock ou a Battlestate Games.
+- Alterar o IP não muda a região de voz nem garante acesso ao Go Live. O projeto é independente e não tem vínculo oficial com o Discord, a Jantit, a Proton, o WireSock ou a Battlestate Games.
 
 O arquivo **COMECAR-AQUI.txt** incluído no ZIP traz as instruções para consulta offline.
