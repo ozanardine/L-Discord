@@ -20,13 +20,15 @@ Com a VPN desligada, clique em **Rotas → Jantit**. O L Gamer abre o [cadastro 
 
 1. Se aparecer **Your privacy choices**, escolha a opção de cookies que preferir. O L Gamer aguarda a sua decisão.
 2. **Resolva o CAPTCHA e mantenha a janela aberta.** O L Gamer tenta enviar o cadastro com o nome sugerido e importar o perfil. Se a página ficar parada ou você mudar o nome, use **Criar e importar** no rodapé do aplicativo.
-3. Na versão **2.10.3**, o botão laranja muda para **Baixar e importar** após o envio. Se o download não começar, use esse botão na mesma janela. Ele procura o arquivo sem repetir o cadastro. Se a página não confirmar a conta ou não disponibilizar o arquivo, confira o aviso acima do botão.
+3. Na versão **2.10.4**, o botão laranja muda para **Baixar e importar** após o envio. Se o download não começar, use esse botão na mesma janela. Ele procura o arquivo sem repetir o cadastro. Se a página não confirmar a conta ou não disponibilizar o arquivo, confira o aviso acima do botão.
 
 Se a Jantit exibir um aviso de bloqueador antes do cadastro, use o botão de recarregar da página. Se o aviso persistir, use **Abrir no navegador** e **Importar .conf**. Não é preciso alterar as configurações globais do computador.
 
 O programa verifica o servidor antes de salvar o perfil WireGuard no cofre do Windows. O arquivo `.conf` e o QR code permitem configurar o acesso e devem ficar em sigilo. Clique em **Conectar** quando quiser usar a rota.
 
-O L Gamer lê **Expiration Date** e **active until**. Quando esses horários diferem em até dois segundos, usa o mais cedo. Para horários sem fuso, considera UTC+7 apenas se a conversão for compatível com o horário de emissão da sessão e a duração em dias. Se o cadastro novo informar só a duração de um a sete dias, o L Gamer estima o vencimento a partir do envio. Passe o mouse sobre a rota para ver o horário local. Se não houver informação suficiente, confirme a data e a hora em **Válido até** e clique em **Salvar rota**.
+Quando a sessão confirmar o cadastro, a versão 2.10.4 tenta ler **Expiration Date** ou o horário do aviso **active until**, mesmo se o campo não estiver disponível. Quando os horários diferem em até dois segundos, usa o mais cedo. Sem fuso explícito, o L Gamer só considera UTC+7 se a conversão for compatível com a hora de emissão e o prazo da conta. Se a página informar apenas o número de dias, o prazo é estimado desde o envio. A Jantit define o vencimento real.
+
+Se aparecer **Confirmar validade**, cole a data da Jantit com **Horário da Jantit (UTC+7)** selecionado. Confira a prévia do horário local antes de salvar. Se já converteu para sua hora local, escolha **Horário do PC**. O aplicativo não recalcula automaticamente as datas dos perfis antigos.
 
 **Para renovar**, ative **Preparar renovação da Jantit ao vencer** na engrenagem. A opção vem desligada. Com o app em segundo plano, o L Gamer avisa pela bandeja. O cadastro abre uma vez quando o painel estiver em primeiro plano, livre e com a VPN desligada. Se a VPN estiver ativa, desconecte quando puder. Cada emissão requer um novo CAPTCHA. A substituição preserva os perfis da Proton. A página de resultado da sessão privada pode ser perdida ao fechar a janela.
 
@@ -41,6 +43,16 @@ Clique em **+** em **Rotas** ou em **Configurar rotas**. Entre na sua conta [Pro
 Mantenha a janela aberta. O L Gamer pula os servidores já salvos e fecha a janela ao completar as nove rotas. Se alguma estiver indisponível ou a Proton solicitar outra verificação, os perfis salvos continuam disponíveis. Use **Modo manual** antes de entrar para escolher uma rota por vez.
 
 O conjunto inclui México (#6 e #10), Estados Unidos (#28, #148, #38 e #86), Canadá (#4 e #24) e Países Baixos (#30). A disponibilidade depende da conta e da Proton. O L Gamer não revoga certificados. Se você tiver um certificado do L Gamer na Proton sem uma cópia local, importe seu arquivo `.conf` ou gere outra configuração manualmente com nome diferente. A criação automática depende da estrutura da página e pode ser interrompida por alterações no site ou pelos [limites de uso da Proton](https://proton.me/legal/terms).
+
+## Modo otimizado para o Discord
+
+Em **Preferências**, ative **Modo otimizado · chat e imagens diretos (experimental)**. O efeito começa na próxima conexão. Para que o Discord abra novas conexões, reinicie-o fora de uma chamada. A opção vem desligada e funciona tanto com a Proton quanto com a Jantit.
+
+O L Gamer consulta o DNS do Windows a cada conexão e exclui do túnel os IPs públicos conhecidos da API, do Gateway e dos servidores de imagens do Discord. Esses destinos recebem seu IP normal. A regra vale para os executáveis do Discord. O app não lê mensagens, não instala certificados e não muda o DNS do Windows.
+
+O [WireSock filtra por IP e aplicativo](https://wiresock.net/documentation/wiresock-secure-connect/advanced-parameters). O [Discord usa infraestrutura comum para voz e vídeo](https://discord.com/blog/how-we-moved-discord-voice-to-the-edge). O restante do tráfego compatível, inclusive voz, câmera e compartilhamento de tela, pode passar pela VPN. Não há garantia de separar apenas a tela. Destinos com o mesmo IP compartilham a regra. IPs novos podem usar a VPN até a próxima conexão.
+
+Se o DNS falhar para um serviço essencial ou o WireSock não confirmar as exclusões, o L Gamer cancela a conexão. Se o Go Live deixar de funcionar, desative o modo otimizado e reconecte para voltar ao modo padrão.
 
 ## Como escolher a rota
 
