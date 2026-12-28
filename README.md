@@ -16,7 +16,14 @@ Em **Assets**, escolha `L-Gamer-…-Windows-x64.zip` para uma instalação nova.
 
 ### Buenos Aires 1 pela Jantit
 
-Na versão **2.10.0**, com a VPN desligada, clique em **Rotas → Jantit**. O L Gamer abre o [cadastro gratuito de Buenos Aires 1](https://www.vpnjantit.com/create-free-account?server=ar1&type=WireGuard) e sugere um nome aleatório. **Resolva o CAPTCHA da Jantit e mantenha a janela aberta.** O programa tenta enviar o cadastro uma única vez, baixar o arquivo WireGuard `.conf`, verificar o servidor e salvar a rota no cofre do Windows. Clique em **Conectar** quando quiser usar a rota.
+Com a VPN desligada, clique em **Rotas → Jantit**. O L Gamer abre o [cadastro gratuito de Buenos Aires 1](https://www.vpnjantit.com/create-free-account?server=ar1&type=WireGuard). A versão **2.10.1** permite carregar os serviços de anúncios e consentimento da página na sessão privada do aplicativo. Essa alteração fica restrita ao painel da Jantit.
+
+1. Se aparecer **Your privacy choices**, escolha a opção de cookies que preferir. O L Gamer aguarda a sua decisão.
+2. Espere o aplicativo preencher o nome. **Resolva o CAPTCHA da Jantit e mantenha a janela aberta.**
+
+Se a Jantit exibir um aviso de bloqueador antes do cadastro, use o botão de recarregar da página. Se o aviso persistir, use **Abrir no navegador** e **Importar .conf**. Não é preciso alterar as configurações globais do computador.
+
+O programa tenta enviar o cadastro uma única vez, baixar o arquivo WireGuard `.conf`, verificar o servidor e salvar a rota no cofre do Windows. Clique em **Conectar** quando quiser usar a rota.
 
 O L Gamer usa o vencimento indicado pelo site ou estima a validade com o período de um a sete dias informado no cadastro novo, contado a partir do envio. Passe o mouse sobre a rota para ver o horário local. Se não houver informação suficiente, confirme a data e a hora em **Válido até** e clique em **Salvar rota**.
 
