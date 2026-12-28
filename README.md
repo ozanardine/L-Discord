@@ -16,11 +16,15 @@ Em **Assets**, escolha `L-Gamer-…-Windows-x64.zip` para uma instalação nova.
 
 ### Buenos Aires 1 pela Jantit
 
-A partir da versão **2.9.0**, clique em **Jantit** para abrir o [cadastro oficial WireGuard de Buenos Aires 1](https://www.vpnjantit.com/create-free-account?server=ar1&type=WireGuard) na janela integrada. Preencha o formulário, faça a verificação do site e baixe o perfil individual `.conf` nessa janela. Se o site ou o download falhar, use **Abrir no navegador** e depois **Jantit → Importar .conf**.
+Na versão **2.10.0**, com a VPN desligada, clique em **Rotas → Jantit**. O L Gamer abre o [cadastro gratuito de Buenos Aires 1](https://www.vpnjantit.com/create-free-account?server=ar1&type=WireGuard) e sugere um nome aleatório. **Resolva o CAPTCHA da Jantit e mantenha a janela aberta.** O programa tenta enviar o cadastro uma única vez, baixar o arquivo WireGuard `.conf`, verificar o servidor e salvar a rota no cofre do Windows. Clique em **Conectar** quando quiser usar a rota.
 
-Confira o prazo informado pela Jantit. Em **Válido até**, informe a data e a hora de vencimento no horário local do PC. Os atalhos de dias contam a partir de agora. Confira o valor antes de clicar em **Salvar rota**. O botão Jantit verifica o servidor `ar1.vpnjantit.com:1024` ou um IP confirmado pelo DNS desse servidor na mesma porta.
+O L Gamer usa o vencimento indicado pelo site ou estima a validade com o período de um a sete dias informado no cadastro novo, contado a partir do envio. Passe o mouse sobre a rota para ver o horário local. Se não houver informação suficiente, confirme a data e a hora em **Válido até** e clique em **Salvar rota**.
 
-A rota gratuita é temporária. Para renovar, repita o processo no botão **Jantit**. O novo perfil substitui o anterior de Buenos Aires 1, preservando os da Proton. O L Gamer considera o prazo informado por você. A disponibilidade e o vencimento efetivo dependem da [Jantit](https://www.vpnjantit.com/free-wireguard-argentina).
+**Para renovar**, ative **Preparar renovação da Jantit ao vencer** na engrenagem. A opção vem desligada. Com o app em segundo plano, o L Gamer avisa pela bandeja. O cadastro abre uma vez quando o painel estiver em primeiro plano, livre e com a VPN desligada. Se a VPN estiver ativa, desconecte quando puder. Cada emissão requer um novo CAPTCHA. A substituição preserva os perfis da Proton. Se fechar o cadastro, use **Jantit** quando quiser retomar.
+
+**Modo manual** interrompe o preenchimento automático. Se o site mudar ou o download falhar, confira se o acesso já foi criado antes de repetir o cadastro. Baixe o arquivo individual pelo site ou use **Abrir no navegador** e volte a **Jantit → Importar .conf**. O botão aceita apenas `ar1.vpnjantit.com:1024` ou um IP confirmado pelo DNS desse servidor na mesma porta.
+
+A [Jantit](https://www.vpnjantit.com/free-wireguard-argentina) controla a disponibilidade, o prazo efetivo e os [limites de criação de contas gratuitas](https://www.vpnjantit.com/terms-and-service). Os perfis são pessoais.
 
 ### Rotas alternativas pela Proton
 
