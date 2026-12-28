@@ -16,16 +16,17 @@ Em **Assets**, escolha `L-Gamer-…-Windows-x64.zip` para uma instalação nova.
 
 ### Buenos Aires 1 pela Jantit
 
-Com a VPN desligada, clique em **Rotas → Jantit**. O L Gamer abre o [cadastro gratuito de Buenos Aires 1](https://www.vpnjantit.com/create-free-account?server=ar1&type=WireGuard). A versão **2.10.1** permite carregar os serviços de anúncios e consentimento da página na sessão privada do aplicativo. Essa alteração fica restrita ao painel da Jantit.
+Com a VPN desligada, clique em **Rotas → Jantit**. O L Gamer abre o [cadastro gratuito de Buenos Aires 1](https://www.vpnjantit.com/create-free-account?server=ar1&type=WireGuard). O aplicativo permite carregar os serviços de anúncios e consentimento da página na sessão privada do aplicativo. Essa alteração fica restrita ao painel da Jantit.
 
 1. Se aparecer **Your privacy choices**, escolha a opção de cookies que preferir. O L Gamer aguarda a sua decisão.
-2. Espere o aplicativo preencher o nome. **Resolva o CAPTCHA da Jantit e mantenha a janela aberta.**
+2. Espere o aplicativo preencher o nome. **Resolva o CAPTCHA da Jantit e mantenha a janela aberta.** Se escolher outro nome, clique em **Create Username WireGuard** uma única vez após a verificação.
+3. Na **2.10.2**, o L Gamer tenta identificar a configuração de Buenos Aires 1 mesmo quando você escolhe outro nome. Se o site indicar que o acesso foi criado, não envie o formulário de novo. Se o download não começar, clique em **Download Wireguard Config ar1** nessa mesma janela.
 
 Se a Jantit exibir um aviso de bloqueador antes do cadastro, use o botão de recarregar da página. Se o aviso persistir, use **Abrir no navegador** e **Importar .conf**. Não é preciso alterar as configurações globais do computador.
 
-O programa tenta enviar o cadastro uma única vez, baixar o arquivo WireGuard `.conf`, verificar o servidor e salvar a rota no cofre do Windows. Clique em **Conectar** quando quiser usar a rota.
+O programa verifica o servidor antes de salvar o perfil WireGuard no cofre do Windows. O arquivo `.conf` e o QR code permitem configurar o acesso e devem ficar em sigilo. Clique em **Conectar** quando quiser usar a rota.
 
-O L Gamer usa o vencimento indicado pelo site ou estima a validade com o período de um a sete dias informado no cadastro novo, contado a partir do envio. Passe o mouse sobre a rota para ver o horário local. Se não houver informação suficiente, confirme a data e a hora em **Válido até** e clique em **Salvar rota**.
+O L Gamer lê **Expiration Date** e **active until**. Quando esses horários diferem em até dois segundos, usa o mais cedo. Para horários sem fuso, considera UTC+7 apenas se a conversão for compatível com o horário de emissão da sessão e a duração em dias. Se o cadastro novo informar só a duração de um a sete dias, o L Gamer estima o vencimento a partir do envio. Passe o mouse sobre a rota para ver o horário local. Se não houver informação suficiente, confirme a data e a hora em **Válido até** e clique em **Salvar rota**.
 
 **Para renovar**, ative **Preparar renovação da Jantit ao vencer** na engrenagem. A opção vem desligada. Com o app em segundo plano, o L Gamer avisa pela bandeja. O cadastro abre uma vez quando o painel estiver em primeiro plano, livre e com a VPN desligada. Se a VPN estiver ativa, desconecte quando puder. Cada emissão requer um novo CAPTCHA. A substituição preserva os perfis da Proton. Se fechar o cadastro, use **Jantit** quando quiser retomar.
 
