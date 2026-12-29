@@ -44,15 +44,9 @@ Mantenha a janela aberta. O L Gamer pula os servidores já salvos e fecha a jane
 
 O conjunto inclui México (#6 e #10), Estados Unidos (#28, #148, #38 e #86), Canadá (#4 e #24) e Países Baixos (#30). A disponibilidade depende da conta e da Proton. O L Gamer não revoga certificados. Se você tiver um certificado do L Gamer na Proton sem uma cópia local, importe seu arquivo `.conf` ou gere outra configuração manualmente com nome diferente. A criação automática depende da estrutura da página e pode ser interrompida por alterações no site ou pelos [limites de uso da Proton](https://proton.me/legal/terms).
 
-## Modo otimizado para o Discord
+## Conexão do Discord
 
-Em **Preferências**, ative **Modo otimizado · chat e imagens diretos (experimental)**. O efeito começa na próxima conexão. Para que o Discord abra novas conexões, reinicie-o fora de uma chamada. A opção vem desligada e funciona tanto com a Proton quanto com a Jantit.
-
-O L Gamer consulta o DNS do Windows a cada conexão e exclui do túnel os IPs públicos conhecidos da API, do Gateway e dos servidores de imagens do Discord. Esses destinos recebem seu IP normal. A regra vale para os executáveis do Discord. O app não lê mensagens, não instala certificados e não muda o DNS do Windows.
-
-O [WireSock filtra por IP e aplicativo](https://wiresock.net/documentation/wiresock-secure-connect/advanced-parameters). O [Discord usa infraestrutura comum para voz e vídeo](https://discord.com/blog/how-we-moved-discord-voice-to-the-edge). O restante do tráfego compatível, inclusive voz, câmera e compartilhamento de tela, pode passar pela VPN. Não há garantia de separar apenas a tela. Destinos com o mesmo IP compartilham a regra. IPs novos podem usar a VPN até a próxima conexão.
-
-Se o DNS falhar para um serviço essencial ou o WireSock não confirmar as exclusões, o L Gamer cancela a conexão. Se o Go Live deixar de funcionar, desative o modo otimizado e reconecte para voltar ao modo padrão.
+O L Gamer usa uma única regra para o Discord. Mensagens, imagens, chamadas e transmissões seguem a mesma rota, conforme os protocolos cobertos pelo perfil. Os outros aplicativos continuam na conexão normal. A versão 2.11.2 ignora a antiga preferência de chat e imagens, mesmo que ela estivesse ligada.
 
 ## Como escolher a rota
 
